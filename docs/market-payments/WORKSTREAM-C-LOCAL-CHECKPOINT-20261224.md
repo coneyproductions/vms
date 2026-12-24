@@ -2,6 +2,16 @@
 
 **Accepted-price source/component PASS; installed variable-price integration and Production payments remain HOLD. Infrastructure HOLD unchanged.**
 
+## Latest increment: installed qualification BLOCKED before execution
+
+Preflight found the retained native order136/A2 fixture and its permanently closed adapter are bound to the original $15 accepted offer, payload and receipt hashes. Retained synthetic Square order/payment totals are1500USD cents; both case and continuation validators explicitly require1500. Reusing it unchanged would verify $15 compatibility, not an installed different-price journey. Repricing that captured operation would invalidate its immutable evidence. Prior $30/$75.25 component PASS remains valid at its declared synthetic-interface scope.
+
+Stopped at this material fixture mismatch before installation, database/bootstrap, grant activation, worker, browser, provider or payment execution. No product failure is demonstrated; candidate price1 and qualified installed split11/split5 remain unchanged. No access opened; all closed grants stay closed.
+
+Minimum next work: a distinct provenance-bound isolated NONPAYMENT accepted-price fixture, exclusive eligible location and exact case/amount/receipt-bound adapter; then one installed composed checkout/confirmation/persistence qualification. This needs no actual payment or Square request. Production merchant admission was not advanced after the stop. Existing infrastructure, acceptance and separate hosted approvals remain release gates.
+
+Read-only findings committed privately as `8cc45bbf22ef23b3f72cb1e8152735c575b78756`, locally **not pushed**; functional candidate source remains `b600c2ced054a2a13f48f7d6fd67960727505c96`. No additional correction cycle or cross-thread activity. Paused for direction.
+
 ## Latest milestone: accepted pricing and merchant configuration
 
 Private source `b600c2ced054a2a13f48f7d6fd67960727505c96` committed locally, NOT PUSHED. Candidate Market `0.16.63-local.20261224.210price1` / Square `5.5.5-sr.20261224.210price1` is source-only, not installed or released. Previously qualified installed split11/split5 remains untouched.
