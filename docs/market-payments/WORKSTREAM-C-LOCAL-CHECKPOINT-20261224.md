@@ -1,32 +1,35 @@
 # #210 / #211 — consolidated Local checkout checkpoint, December24,2026
 
-**Status: partial source/component qualification; UNINSTALLED. No successful composed checkout, booking persistence or launch acceptance yet.** Production and the separate infrastructure HOLD remain.
+**Status: financial completion implemented and component-qualified; candidate UNINSTALLED. Full native checkout/booking persistence and launch acceptance remain unfinished. Production and the separate infrastructure HOLD remain.**
 
-The minimum launch requires self-service booth selection, exclusive automatic reservation, automatic order creation, website payment and automatic payment recording. Only final booking confirmation may temporarily be staff-assisted. Manual order creation, payment-link distribution and routine payment reconciliation remain excluded.
+Minimum launch retains self-service booth selection, exclusive automatic reservation, automatic order creation, website payment and automatic payment recording. Only final booking confirmation may temporarily be staff-assisted. Manual orders, payment-link distribution and routine reconciliation remain excluded.
 
 ## Latest completed milestone
 
-Private source commit `1b9a1852f94a6d6f53a91edab5321891f793939c` on the existing Workstream C branch, committed locally and NOT PUSHED. Market/Square split4 candidate remains uninstalled. Only this sanitized documentation is public.
+Private source commit `4767f76a6e48b19dd388eed17e4e433bac91d9b0`, committed locally and NOT PUSHED. Market/Square split5 source remains uninstalled. Only sanitized documentation is published here.
 
-The authenticated initial SDK capture now records the typed receipt, existing R2 capture proof and durable verified handoff, then fences the SAME ledger FINALIZING/CAPTURED under its original financial mutex. Necessary normal Woo bookkeeping is left to the existing automatic completion worker under the previously completed write guard. The initial API/transaction/handler/return branches avoid same-request approval-note, transaction binding and payment_complete work, and return to the existing business booking-status page. This is processing acknowledgement, not a paid/confirmed-booking claim. No payment is replayed.
+An exact completed **bookkept** handoff can now enter a separate financial request, reuse the original native financial mutex and fresh captured-funds validation, and commit the SAME ledger to PAID without Woo bookkeeping or another charge. The generic fresh-FINALIZING barrier remains. Only this explicit, current-authorized handoff entry admits the completed cohort; wrong/missing/unfinished evidence refuses. Original receipt/generation/customer/amount/merchant/capture instant and refunds remain protected. Native/C paid recording requires fresh capture timestamps to match the retained receipt.
 
-Focused NONPAYMENT qualification:89 SDK/response-to-handoff checks,24 actual native routing checks,12 actual durable-store composition checks and14 source-preservation checks pass. Actual SDK models, wpdb/MySQL/mutex/CAS, handoff schema/store/ops admission and native branch bodies are exercised; principal/current-record/job authority, registry/transaction/cache profiles and routing order/transport interfaces are explicitly synthetic. Installed WP/Woo callbacks, full financial authority, browser persistence and provider interoperability remain unqualified. Fixture-only failures and superseded evidence remain retained.
+The existing automatic worker routes verified handoffs to ordinary bookkeeping and bookkept handoffs to financial completion; started/uncertain work is never replayed. The existing C outcome routine constructs its paid proof. Its paid-reference CAS now binds the complete handoff/job/native financial preimages, current native paid order/customer/amount/unique transaction bindings/provider-user association, original fee and bounded fee metadata, plus original operation/token/payload/session/lease checks. Exact proof/revision readback is mandatory. Lost acknowledgement preserves the committed state while reporting uncertainty. Booking confirmation remains a later separate request.
 
-Changed-file scanners: WPCS1011errors/107warnings unchanged; PluginCheck1error/1warning unchanged. Five shifted message-line references map to exact unchanged source; zero new actionable/unmapped findings. Native historical debt remains, and no full-plugin compliance PASS is claimed.
+Qualification:31 actual MySQL/C reference-CAS checks,64 composed native/C financial checks (including actual reconciliation routine reaching durable PAID plus C paid reference),14 actual worker dispatch checks and15 source-preservation/equivalence checks PASS. SDK models, wpdb/MySQL/native mutex, receipt eligibility/funds validator/native PAID CAS, C completion evidence/proof construction/reference CAS are actual. Principal/relationship/Core authorization, registry/cache/native environment/job/phase and HPOS order-reader interfaces remain explicitly synthetic. No installed WP/Woo full-callback, browser persistence, provider interoperability or full critical-journey PASS is claimed.
+
+Changed-file WPCS623errors/92warnings→622/92, no new findings. PluginCheck1error/5warnings→1/6: one new closed prepared-predicate false positive explicitly disposed; existing expanded prepared sink reviewed; two shifted source-message references mapped;0unmapped. Native/full-plugin debt remains, with no submission-clean claim.
 
 ## Retained completed components
 
-- Closed one-use durable handoff/schema and immutable payment/reservation identity.
-- Guarded handoff persistence, automatic worker recognition and native bookkeeping execution components.
-- Bookkeeping write guard preserving original order/customer/amount/receipt/resource, with stale-owner, receipt-drift and acknowledgement-loss checks.
-- Early receipt diagnostics, native binding/environment/HPOS source corrections at their previously recorded scopes. Earlier artificial native-helper composition evidence remains superseded.
+- Durable one-use handoff, immutable payment/reservation identity and guarded persistence.
+- Initial authenticated payment response→receipt/capture/handoff→FINALIZING path; return to existing protected booking status.
+- Guarded ordinary Woo bookkeeping using normal native helpers/callbacks in its separate request.
+- Native PAID and durable C paid-reference completion described above.
+- Earlier diagnostics/native binding/environment/HPOS source corrections remain qualified only at their recorded scopes. Superseded artificial native-helper composition evidence stays superseded.
 
-Prior private commits `dd8ae013`, `e8a951d2`, `756e744b`, `d9d84f67` and `28324843` remain preserved locally. The earlier composed failure (Woo completed while ledger FINALIZING/booking unconfirmed) remains a failed historical integration result; these component milestones do not relabel it PASS.
+Private source milestones `dd8ae013`, `e8a951d2`, `756e744b`, `d9d84f67`, `28324843`, `1b9a1852` and `4767f76a` are preserved locally. The earlier installed failure (Woo completed while ledger FINALIZING/booking unconfirmed) remains historical FAIL; these new component results do not relabel it successful.
 
 ## Shortest remaining path
 
-1. Add the separate financial completion entry for an exact durable **bookkept** handoff, freshly revalidate original receipt/job/claim/merchant/native bindings and existing funds-finality requirements, then record native PAID and the C paid reference without Woo bookkeeping or another charge. Worker currently stops safely at bookkept; the existing fresh-FINALIZING admission barrier remains intact.
-2. Qualify composed automatic worker/bookkeeping, staff booking confirmation and persistence in the isolated nonpayment corridor. Reuse unaffected evidence.
-3. Support actual accepted booth prices and Production merchant configuration, then satisfy separate infrastructure, candidate acceptance and Local→Staging→Production approval gates.
+1. Controlled isolated installation and focused self-service purchase/bookkeeping/financial recording→staff confirmation plus refresh/session persistence with actual native hooks/current authority. Reuse unaffected evidence.
+2. Support and qualify actual accepted booth prices and Production merchant configuration.
+3. Dispose separate infrastructure/candidate acceptance and Local→Staging→Production authorization gates.
 
-The disposable component database/server are retired and socket removed. No original Local database, new provider request, payment submission, historical financial recovery, hosted change, delegation or cross-thread development occurred. Original Local133/A1 recovery remains PLAN ONLY;136/61/131/9715/B1 and all historical evidence and expired grants remain protected. Self-service expired-checkout recovery stays OFF. Agreements.56/Core/frozen PathC remain untouched. Paused at the end of this increment for owner direction.
+Disposable test database/server are retired and socket removed. No original Local database/bootstrap, actual provider request, payment submission, historical recovery, hosted change, new access restoration, delegation or cross-thread development. Original133/A1 recovery stays PLAN ONLY;136/61/131/9715/B1 and all historical/financial evidence and expired grants remain protected. Prospective self-service recovery stays OFF. Agreements.56/Core/frozen PathC untouched. Paused for owner direction after this bounded increment.
