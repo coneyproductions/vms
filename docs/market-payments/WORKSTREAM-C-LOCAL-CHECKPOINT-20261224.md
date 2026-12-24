@@ -2,7 +2,21 @@
 
 **Accepted-price source/component PASS; installed variable-price integration and Production payments remain HOLD. Infrastructure HOLD unchanged.**
 
-## Current checkpoint: normal $30 prepared; browser access blocked
+## Current result: one normal-$30 installed checkout FAIL / protected stop
+
+Private evidence checkpoint `6e83b04829cbf79e2166a97c5fd68d0ac3758b2e` committed locally, **not pushed**. No public functional-source change or new package. Production/infrastructure HOLD unchanged.
+
+Reused installed price1 candidate and SAME prepared normal30 fixture without repeating configuration, native offer generation or synthetic merchant lookup/cache setup. Native Safari verified selection/Review/order-pay all30USD, A1 available and A2/B1 unavailable. Explicit synthetic acceptance created the normal30minute hold and automatic Woo order139. EXACTLY ONE offline nonpayment Pay submission; no card fields, credentials/provider wire or actual payment.
+
+Durable native readback retains payment ID and typed response receipt, ledgerFINALIZING and R2 capture evidence for139. Completion did not reachPAID: commercepaying/Woo pending, exclusive A1 checkout_hold/original deadline preserved. First retained refusal is payment_native_cache at booking-commerce-observers.php355, statements29/cache_statements12/mutations0 (SQL hash14915073a49857ad254db972785735e7bf801b83b9fbc6f9c6201ac3e34db47b). The unchanged cap12 refused another cache statement. Exact nested caller/raw key is not established from that hash. The subsequent automatic worker exited255 with no stdout/stderr; do not invent its later cause. No correction/cap increase/replay/recovery/confirmation. Staff confirmation and session persistence NOT ATTEMPTED because the financial prerequisite failed.
+
+All original rows across20 canonical/financial/operations/task tables exact; original60 financial option records exact by ID/key/raw bytes/autoload, with four new139 records only. Original full-set-equality helper false is honestly retained/disposed as new-record append, not historical drift. Protected133/A1,136/A2,61,131,9715/B1 remain unchanged.139 and its reservation/receipt/deadline stay protected, not reusable for another submission.
+
+Cleanup verified: native Vendor logout, CLI logout, own tab/services/MySQL stopped, socket absent, grant permanentlyCLOSED, exact cert/trust removed, SSL refuses, hosts original bytes exact, config/MU/router restored and temporary auth files removed. No Mac cleanup remains. Stopped at first material defect within the30minute bound. No redundant reviews, new fixtures, additional simulations, provider requests, hosted actions or cross-thread work.
+
+Next minimum blocker: diagnose/correct this specific cache dependency without weakening financial guards or replaying creation. The retained receipt is a useful safeguard but does not establish a completed purchase. Production merchant admission was NOT started under the conditional-success scope; current execution remains Sandbox-only. Custom overrides/recovery/nonessential automation deferred; separate infrastructure/security/cumulative/hosted approvals still required.
+
+## Prior checkpoint: normal $30 prepared; browser access blocked normal $30 prepared; browser access blocked
 
 Owner approved normal-rate30 on the SAME isolated fixture, preserving history and deferring overrides. The existing native rate setting is shared, so only the disposable fixture database was changed through normal Operator configuration; no other Local or hosted database. Fresh native offer generation3 is3000USD, policy-priced, tax0, unaccepted/unheld. Earlier exception30 and policy15 offers remain immutable. Installed price1 candidate unchanged; no new package/public source.
 
