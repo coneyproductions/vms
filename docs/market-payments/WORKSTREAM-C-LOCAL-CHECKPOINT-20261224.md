@@ -1,10 +1,30 @@
 # #210 / #211 — consolidated Local checkout checkpoint, December24,2026
 
-**Status: financial completion implemented and component-qualified; candidate UNINSTALLED. Full native checkout/booking persistence and launch acceptance remain unfinished. Production and the separate infrastructure HOLD remain.**
+**Status: installed split5 critical-journey qualification FAIL. Native financial PAID achieved; C paid reference, staff booking confirmation and browser persistence remain unfinished. Production and infrastructure HOLD remain.**
 
 Minimum launch retains self-service booth selection, exclusive automatic reservation, automatic order creation, website payment and automatic payment recording. Only final booking confirmation may temporarily be staff-assisted. Manual orders, payment-link distribution and routine reconciliation remain excluded.
 
-## Latest completed milestone
+## Latest installed qualification
+
+The exact candidate `4767f76a6e48b19dd388eed17e4e433bac91d9b0` was installed and hash-verified in isolated Local. No product correction was made in this increment. New private checkpoint commit `76d355c80c0cea226821ff0a47ffbb2465808a77` is committed locally, NOT PUSHED. Only sanitized documentation is published here.
+
+Using the existing synthetic payment evidence on a new disposable database clone, three separate automatic-worker requests durably advanced the same operation through verified handoff/FINALIZING, ordinary Woo bookkeeping/bookkept/native Woo completed, then native financial ledger PAID. No new provider request or payment submission occurred. This is NONPAYMENT testing, not Square interoperability or original133 recovery.
+
+**Blocker:** C commerce remained paying with no durable closed paid proof. Staff confirmation and browser persistence were NOT RUN. A bounded current-facts read found the completed handoff/identity and native PAID binding predicates passing, fee data readable and a current pending job, but this does not establish the historical first refusal. Missing private invocation diagnostic binding left that paid-reference refusal unretained. No cause is inferred from later state.
+
+Separate PHP-shutdown failures were retained: ended-reconciliation cleanup refusal/lost maintenance invocation, and protected-bookkeeping mutation refusal. Body progress is not whole-request PASS, and those failures are not established as the cause of the absent paid reference. No further worker or financial command ran after the blocker was identified.
+
+Containment restored: fresh grant permanently closed; original private config/MU/admission/policy hashes exact; provider wire disabled; temporary auth files removed; own disposable MySQL process stopped and socket absent. Failed clone/logs/SQL archive retained-review with removal after disposition. Exact candidate remains installed UNQUALIFIED with runtime stopped. Approved HTTPS/hosts/listeners were never reopened, so no Mac cleanup command is needed for this increment. Original database and historical133/A1/136/61/131/9715/B1 records were untouched. Self-service recovery OFF; Agreements.56/Core/PathC and hosted environments unchanged.
+
+## Shortest remaining path
+
+1. Establish the exact C paid-reference refusal and resolve it plus the observed cleanup failures without weakening payment/identity/reservation safeguards.
+2. One bounded critical same-operation continuation through staff booking confirmation and actual refresh/session persistence.
+3. Qualify actual accepted booth pricing and Production merchant configuration, then remaining candidate/infrastructure and separate Local→Staging→Production approval gates.
+
+Paused for direction. No additional recovery, replay, provider request or payment is authorized by this checkpoint.
+
+## Preserved prior component milestone (historical; not installed PASS)
 
 Private source commit `4767f76a6e48b19dd388eed17e4e433bac91d9b0`, committed locally and NOT PUSHED. Market/Square split5 source remains uninstalled. Only sanitized documentation is published here.
 
@@ -26,10 +46,3 @@ Changed-file WPCS623errors/92warnings→622/92, no new findings. PluginCheck1err
 
 Private source milestones `dd8ae013`, `e8a951d2`, `756e744b`, `d9d84f67`, `28324843`, `1b9a1852` and `4767f76a` are preserved locally. The earlier installed failure (Woo completed while ledger FINALIZING/booking unconfirmed) remains historical FAIL; these new component results do not relabel it successful.
 
-## Shortest remaining path
-
-1. Controlled isolated installation and focused self-service purchase/bookkeeping/financial recording→staff confirmation plus refresh/session persistence with actual native hooks/current authority. Reuse unaffected evidence.
-2. Support and qualify actual accepted booth prices and Production merchant configuration.
-3. Dispose separate infrastructure/candidate acceptance and Local→Staging→Production authorization gates.
-
-Disposable test database/server are retired and socket removed. No original Local database/bootstrap, actual provider request, payment submission, historical recovery, hosted change, new access restoration, delegation or cross-thread development. Original133/A1 recovery stays PLAN ONLY;136/61/131/9715/B1 and all historical/financial evidence and expired grants remain protected. Prospective self-service recovery stays OFF. Agreements.56/Core/frozen PathC untouched. Paused for owner direction after this bounded increment.
