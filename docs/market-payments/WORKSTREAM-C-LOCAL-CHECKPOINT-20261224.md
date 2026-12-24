@@ -1,37 +1,31 @@
 # #210 / #211 — consolidated Local checkout checkpoint, December24,2026
 
-**Recording, staff confirmation and server-session persistence PASS. Full browser/shutdown qualification and Production remain HOLD.**
+**PASS: bounded Local NONPAYMENT shutdown/browser milestone. Ready for accepted booth-price support and Production merchant configuration qualification. Production and the independent infrastructure HOLD remain.**
 
-Minimum launch retains self-service booth selection, exclusive automatic reservation, automatic order creation, website payment and automatic payment recording. Only final booking confirmation may temporarily be staff-assisted. No manual orders, payment-link distribution or routine manual reconciliation.
+Minimum launch retains self-service booth selection, exclusive automatic reservation, automatic order creation, website payment and automatic payment recording. Final booking confirmation may temporarily be staff-assisted; manual orders, payment-link distribution and routine reconciliation remain excluded.
 
 ## Latest verified milestone
 
-Private source commit `e98bfe2e76f40a8f734485a0d79a57b85e05f8fb`, committed locally and NOT PUSHED. Final installed Market `0.16.63-local.20261224.210split9`, unchanged Square split5. Exact artifact/manifests retained privately; only sanitized documentation is published here.
+Private source `2250700464d4ccf99f73473e40e9385979cd4157` committed locally, NOT PUSHED. Exact installed Market `0.16.63-local.20261224.210split11`; Square split5 unchanged. Artifacts/manifests/source retained privately; only sanitized documentation is published here.
 
-**Exact booking-reference cause:** the fee name contains a Unicode middle dot. The C commerce table has mixed ASCII/UTF-8 columns; native WordPress whole-query charset validation consequently treats it as ASCII. Embedding the fee name literally in the new paid-reference predicate caused a schema-read refusal and, when that read was temporarily admitted, invalid-data rejection before the update reached MySQL.
+The remaining conflict was an optional native performance-log append after protected reconciliation ended. Final correction registers one request-local option filter only after the original invocation finishes. Exact original handle/session/context/registries, pinned native shutdown/store caller, actual entry, healthy bounded existing log bytes and normal append/trim must match. Returning the exact old value lets native update_option skip SQL. Financial writes, query fences, old records and failure/lifetime flags remain unchanged; normal logging elsewhere remains unchanged. No global plugin disable, callback removal, Core patch, SQL-write allowance or payment replay.
 
-**Minimum correction:** encode only the exact fee-name expected-old bytes as prepared hex, comparing `BINARY order_item_name=UNHEX(%s)`. Every original money/customer/payment/receipt/resource/job/session/lease/CAS predicate stays intact. Final payment/schema/ended guards are unchanged. No database isolation/schema change or callback suppression.
+Actual installed qualification on an independent retained-synthetic-PAID clone: staff status reconciliation completed through full native PHP shutdown with external exit0, exact diagnostic-deferred flag, no financial failure/fatal error, and existing log bytes unchanged. The initial over-restrictive generic-hook draft remains failed evidence; final source reuses the already-pinned native option callback composition.
 
-Actual wpdb/MySQL isolated schema proof: original Unicode query rejected, byte-equivalent ASCII-hex query updates one exact row, wrong preimage zero affected, original preimages preserved. Changed-scope WPCS0/0 and PluginCheck0 errors/2 inherited warnings on both sides,0 new. Earlier failed/nonrepresentative proof drafts retained; no full-plugin compliance claim.
+Actual native Safari qualification reused the confirmed booking. Secure HTTPS without warning bypass; dedicated Vendor signed in and navigated My Account→Vendor Portal→My Market Dates. Visible “Booth A2 is confirmed”, “$15.00 paid”, order136 persisted after refresh and full logout/new sign-in. Final signout verified, password saving declined and temporary tab closed. Chrome rejected the temporary Local leaf before login and was not bypassed; Safari is the qualified browser.
 
-Using retained synthetic PAID-state evidence without repeating payment/bookkeeping, the corrected native staff status path committed C `paid` and its closed paid proof. Normal capability/nonce-checked staff confirmation completed successfully. Separate fresh authenticated requests, including a new native Operator sign-in/session, verified `confirmed_paid`, valid durable paid evidence, no pending event, exclusive original booth and unchanged claim/generation/payment/deadline. This is NONPAYMENT server/session testing, not actual provider interoperability or browser persistence.
+Fresh native readback verifies confirmed_paid, valid paid evidence, exclusive booth, no pending event, original order/deadline and native relationship Ready. Ordinary requests have no skip filter/context mutation. Original payment/four financial keys and protected historical records match retained preimages. Six byte-preservation assertions confirm unchanged ownership, SQL/diagnostic fences and composition; reconciliation differs only by the end-of-request filter registration.
 
-## Remaining blocker
+Changed-scope WPCS0/0 both; PluginCheck0errors/2inherited warnings both. One raw message delta is a mapped assignment/sink line shift;0new actionable findings. Whole-plugin debt/submission HOLD retained. Existing payment, bookkeeping, PAID, C-reference and staff-confirmation evidence reused at its declared scope. No new real Square, payment, blanket full-worker/cron or cross-browser claim.
 
-The financial request body commits, but PHP shutdown still refuses the native resource-fingerprint diagnostic UPDATE. An isolated schema-read experiment exposed that later refusal; its failed source/process evidence is retained and the experiment is excluded from final source. No write permission was widened. The earlier recording failure is now fixed; the diagnostic failure remains separate. Whole-financial-request shutdown is NOT PASS.
+## Next minimum-launch milestone
 
-Actual browser persistence was NOT RUN: separately required access approval remained pending; HTTPS/keychain trust/hosts/listeners were never opened. Server/session persistence does not substitute for browser qualification.
+1. Replace the narrowly qualified $15 Sandbox limits with actual immutable accepted booth prices and matching receipt/amount validation.
+2. Qualify Production merchant/environment configuration under appropriate separate provider-access authorization.
+3. Complete remaining candidate/infrastructure acceptance and separately authorized Local→Staging→Production promotion. No Production approval is implied here.
 
-## Remaining path
+## Containment and preservation
 
-1. Resolve the exact native diagnostic UPDATE/shutdown boundary and verify a clean complete financial request without replaying payment.
-2. Complete actual browser refresh/session persistence.
-3. Qualify accepted booth prices and Production merchant configuration; dispose independent infrastructure/candidate acceptance and separate Local→Staging→Production approval gates.
+Exact user-keychain leaf/trust removed; original hosts bytes restored automatically and verified. Both loopback listeners/all three own disposable MySQL servers stopped; sockets absent. Original private config/MU/policy hashes exact; provider wire OFF; grants permanently closed; temporary auth files removed. No Mac cleanup command remains. Confirmed/failed clones/logs/SQL and qualification evidence retained privately with review/removal disposition; original runtime database never started.
 
-## Containment and retained evidence
-
-Both disposable MySQL servers stopped and sockets absent; original private config/MU/policy hashes exact; provider wire disabled; all new grants permanently closed; temporary auth files removed. Confirmed and failed clones/logs/SQL archived privately with retain-review/removal disposition. Original runtime database never started. No new Square request, payment submission, original133 recovery, hosted change, delegation or cross-thread development. Protected historical native financial/order/meta/C records match retained preimages.133/A1/61/131/9715/B1 and old evidence remain protected; self-service recovery OFF; Agreements.56/Core/PathC untouched.
-
-Prior private source milestones and component evidence (handoff, normal bookkeeping, native binding/environment/HPOS and financial/C CAS qualification) remain preserved at their declared scopes. Superseded artificial-composition proof stays superseded. Previous installed FAIL and failed shutdown chronology are not relabeled successful by this milestone.
-
-Paused for direction. Production and independent infrastructure HOLD remain.
+No provider requests, payment submissions/replays, original133 recovery, hosted changes, delegation or cross-thread development.133/A1/61/131/9715/B1 and historical evidence protected; self-service recovery OFF; acceptedAgreements.56/Core/PathC untouched. Prior failures and superseded proofs remain historical, not relabeled. Paused for direction within the30-minute limit.
