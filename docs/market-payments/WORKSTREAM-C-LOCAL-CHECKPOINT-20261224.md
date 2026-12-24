@@ -2,6 +2,22 @@
 
 **Accepted-price source/component PASS; installed variable-price integration and Production payments remain HOLD. Infrastructure HOLD unchanged.**
 
+## Latest single attempt: stopped at pre-acceptance price mismatch
+
+Private checkpoint `7da85ff4cc23488a12e97c9085acab2125e6d0ef` committed locally, **not pushed**. No public functional source correction or second attempt. Complete variable-price checkout is **NOT qualified**.
+
+Actual secure Safari native login/navigation reached the SAME prepared business138/Market45/A1 fixture. My Market Dates and booth selection showed $30; the following Review page and unchecked acceptance text showed $15. Neither checkbox nor Hold was used. Fresh native readback proves original generation1 $30 Operator-exception offer remains intact, while normal review appended generation2 $15 policy-priced offer. The fixture remains unaccepted/unheld; order count unchanged34; synthetic and actual payment submissions0. Original confirmed136 remains confirmed_paid. This does not show an accepted price changing or a payment-recording failure—the financial stage was never reached.
+
+Fixture preparation used a $30 Operator exception while the date's ordinary standard policy is $15. Lowest-development continuation is to configure the SAME isolated fixture/date's ordinary rate to $30 through existing Operator controls, preserving accepted old commitments, then bind its final native offer and qualify once. No new fixture or override-persistence feature is needed for that route. Confirm Local-only date-wide pricing scope before changing it. Persisting staff overrides through booth review is an alternative product-policy correction, deferred rather than silently implemented under this stop.
+
+Actual Square Sandbox was not a simple configuration switch: retained native/emulator customer bindings are synthetic and the adapter rejects genuine credentials. No real provider allowance was requested. Simulation preparation reused existing evidence, removed only obsolete private old-receipt veto/trace and fault injection, verified exact-case/foreign-job exclusion and refreshed Operations health with legitimate empty native worker ticks. All native pre-acceptance checks then passed. These are not financial-worker completion proofs.
+
+Temporary Local access was separately owner-approved; exact same leaf/user-keychain hostname trust, marked hosts line and loopback listeners only. Native Safari reported secure HTTPS without bypass; password storage declined. Following the pricing stop, Vendor logged out normally, own tab closed, CLI sessions logged out, grant permanently closed, all own services stopped, exact config/MU/router preimages restored and temporary auth removed. Exact certificate/trust absent, native SSL verification refuses, original hosts bytes exact; no Mac cleanup remains. Original canonical/native financial rows and financial records compare exact. Stopped same-fixture state and audit evidence retained privately; no rollback or original133 recovery.
+
+Minimum revenue path remains: resolve the ordinary-price fixture/configuration issue and perform one complete journey; implement/qualify minimum Production merchant/environment admission (current C execution is Sandbox-only, not unlocked by entering credentials); resolve independent infrastructure HOLD and obtain separate hosted approvals. Staff confirmation remains acceptable; recovery/nonessential automation deferred.
+
+Owner tasks that conserve credits: confirm normal booth-price schedule and override intent; identify intended Production Square merchant/active location (US/USD, no tokens/passwords in chat); obtain GoDaddy disposition of open security/cron/email infrastructure findings. No live/hosted setting change is requested. Production/infrastructure HOLD unchanged.
+
 ## Latest increment: native $30 fixture prepared / installed preflight PASS
 
 Private checkpoint `52007d840e22e6f4b63901fc6aa4e8bdcae37caf` committed locally, **not pushed**. Public functional source remains `b600c2ced054a2a13f48f7d6fd67960727505c96`. Paired price1 Market/Square packages are now installed/hash-verified in contained Local. Complete variable-price checkout remains **NOT RUN / HOLD**.
