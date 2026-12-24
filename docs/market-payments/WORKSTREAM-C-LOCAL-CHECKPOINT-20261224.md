@@ -2,7 +2,23 @@
 
 **Accepted-price source/component PASS; installed variable-price integration and Production payments remain HOLD. Infrastructure HOLD unchanged.**
 
-## Latest increment: installed qualification BLOCKED before execution
+## Latest increment: native $30 fixture prepared / installed preflight PASS
+
+Private checkpoint `52007d840e22e6f4b63901fc6aa4e8bdcae37caf` committed locally, **not pushed**. Public functional source remains `b600c2ced054a2a13f48f7d6fd67960727505c96`. Paired price1 Market/Square packages are now installed/hash-verified in contained Local. Complete variable-price checkout remains **NOT RUN / HOLD**.
+
+One new native synthetic business138 uses the existing dedicated synthetic customer4 through a separate active owner link with primary preference unchanged. Ordinary native participation/setup/terms/eligibility commands finalized an immutable $30USD zero-tax booth offer at existing Market45/A1 under the existing authorized Operator exception policy. Old rows, layout, capacity, configured rates and accepted commitments are preserved. No acceptance, timer, reservation or new order was started. Original A2/order136 remains confirmed and its $15 evidence remains valid under the installed candidate.
+
+A distinct inactive adapter binds only this new native case, offer/hash, business, participation and3000cents. Old existing-PID CLI replay tools were excluded; normal browser/staff entry and existing automatic worker remain intended. Original grants were untouched; the preparation grant stayed CLOSED and was never activated. Four case-format checks and21 private syntax checks pass; twelve installed native readiness/readback checks pass. These are preparation checks, not full payment/booking qualification.
+
+A private readback initially used incorrect native column names; the read-only mapping was corrected and rerun without recreating vendor/link. A combined-output interpretation was corrected: the participation process finished normally. No native/Core correction, recovery, flag clearing or authorization weakening occurred.
+
+Fresh baseline comparison proves all original rows exact across20 canonical/native-financial/operations/task tables and60 native four-key financial records. Native fixture steps completed externally and fresh requests proved Ready. New canonical rows are attributable fixture additions; normal setup/auth/diagnostic deltas are not called whole-DB equality. Prior price1 public-source scanner evidence reused; no public functional source changed.
+
+All known execution preparation is now consolidated BEFORE acceptance: normal bounded Local HTTPS/hosts and fresh Operator/Vendor sessions; one dummy-credential synthetic merchant/location bootstrap for the new package; a fresh exact-fixture one-use run grant/source/session check; then one ordinary acceptance/order/simulated-response/recording/bookkeeping/PAID/staff-confirmation/persistence attempt. No interactive CLI bypass was added. Never reopen any closed grant or reprice old receipts.
+
+No provider requests, actual/synthetic payment submissions, hosted changes, historical recovery, delegation or cross-thread work. Source preimages, private fixture snapshot/journals, failed readback and manifests retained. Exact original wp-config/MU files restored, temporary login/cookies removed, own MySQL stopped/socket absent. No HTTPS/hosts/keychain access opened. Price1 remains installed but integration-unqualified; fixture retained for its one planned qualification/removal disposition. Production merchant admission remains an implementation/qualification step beyond configuration observation; Sandbox-only execution gates and independent infrastructure/hosted HOLDs remain.
+
+## Historical preflight blocker: resolved by the new fixture below
 
 Preflight found the retained native order136/A2 fixture and its permanently closed adapter are bound to the original $15 accepted offer, payload and receipt hashes. Retained synthetic Square order/payment totals are1500USD cents; both case and continuation validators explicitly require1500. Reusing it unchanged would verify $15 compatibility, not an installed different-price journey. Repricing that captured operation would invalidate its immutable evidence. Prior $30/$75.25 component PASS remains valid at its declared synthetic-interface scope.
 
