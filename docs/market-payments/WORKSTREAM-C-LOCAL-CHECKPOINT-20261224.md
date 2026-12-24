@@ -2,7 +2,17 @@
 
 **Accepted-price source/component PASS; installed variable-price integration and Production payments remain HOLD. Infrastructure HOLD unchanged.**
 
-## Latest single attempt: stopped at pre-acceptance price mismatch
+## Current checkpoint: normal $30 prepared; browser access blocked
+
+Owner approved normal-rate30 on the SAME isolated fixture, preserving history and deferring overrides. The existing native rate setting is shared, so only the disposable fixture database was changed through normal Operator configuration; no other Local or hosted database. Fresh native offer generation3 is3000USD, policy-priced, tax0, unaccepted/unheld. Earlier exception30 and policy15 offers remain immutable. Installed price1 candidate unchanged; no new package/public source.
+
+No checkout qualification was started. Native Mac authorization for temporary hostname trust/hosts access remained pending; commands were cancelled and containment restored rather than starting a hold. Exact leaf removed, SSL refuses, hosts original bytes exact, own services/socket stopped, config/MU/router restored, synthetic sessions logged out, fresh grant permanently CLOSED. No Mac cleanup remains. One nested sandbox launcher refusal occurred before PHP; the correctly launched normal empty worker later completed0. The earlier ops-not-ready snapshot remains honestly retained, not relabeled all-pass.
+
+Fresh preservation:20 original canonical/financial/operations/task tables retain every original row;60 native financial records exact. Zero new orders, acceptances, reservations, actual or simulated payment submissions. Protected133/A1/61/131/9715/B1 and136/A2 remain unchanged. Private checkpoint `a04a30f978ce1d4d62cf22f67a745a6679e09aad` committed locally, **not pushed**.
+
+Shortest next step: complete the approved Mac prompts before a bounded run, reuse SAME normal30 fixture, verify selection/Review agree, then one simulated purchase through recording/bookkeeping/staff confirmation/session persistence. No new fixture or redundant component tests. Production execution is still Sandbox-only; minimum Production merchant admission needs implementation/qualification after this PASS. Custom override exposure remains deferred/unqualified and must not be enabled at launch. Infrastructure, cumulative acceptance and separate hosted approval HOLDs unchanged. No provider, live payment, hosted action, delegation or cross-thread work.
+
+## Prior attempt: stopped at pre-acceptance price mismatch stopped at pre-acceptance price mismatch
 
 Private checkpoint `7da85ff4cc23488a12e97c9085acab2125e6d0ef` committed locally, **not pushed**. No public functional source correction or second attempt. Complete variable-price checkout is **NOT qualified**.
 
