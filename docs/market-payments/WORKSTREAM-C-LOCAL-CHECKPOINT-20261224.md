@@ -1,48 +1,37 @@
 # #210 / #211 — consolidated Local checkout checkpoint, December24,2026
 
-**Status: installed split5 critical-journey qualification FAIL. Native financial PAID achieved; C paid reference, staff booking confirmation and browser persistence remain unfinished. Production and infrastructure HOLD remain.**
+**Recording, staff confirmation and server-session persistence PASS. Full browser/shutdown qualification and Production remain HOLD.**
 
-Minimum launch retains self-service booth selection, exclusive automatic reservation, automatic order creation, website payment and automatic payment recording. Only final booking confirmation may temporarily be staff-assisted. Manual orders, payment-link distribution and routine reconciliation remain excluded.
+Minimum launch retains self-service booth selection, exclusive automatic reservation, automatic order creation, website payment and automatic payment recording. Only final booking confirmation may temporarily be staff-assisted. No manual orders, payment-link distribution or routine manual reconciliation.
 
-## Latest installed qualification
+## Latest verified milestone
 
-The exact candidate `4767f76a6e48b19dd388eed17e4e433bac91d9b0` was installed and hash-verified in isolated Local. No product correction was made in this increment. New private checkpoint commit `76d355c80c0cea226821ff0a47ffbb2465808a77` is committed locally, NOT PUSHED. Only sanitized documentation is published here.
+Private source commit `e98bfe2e76f40a8f734485a0d79a57b85e05f8fb`, committed locally and NOT PUSHED. Final installed Market `0.16.63-local.20261224.210split9`, unchanged Square split5. Exact artifact/manifests retained privately; only sanitized documentation is published here.
 
-Using the existing synthetic payment evidence on a new disposable database clone, three separate automatic-worker requests durably advanced the same operation through verified handoff/FINALIZING, ordinary Woo bookkeeping/bookkept/native Woo completed, then native financial ledger PAID. No new provider request or payment submission occurred. This is NONPAYMENT testing, not Square interoperability or original133 recovery.
+**Exact booking-reference cause:** the fee name contains a Unicode middle dot. The C commerce table has mixed ASCII/UTF-8 columns; native WordPress whole-query charset validation consequently treats it as ASCII. Embedding the fee name literally in the new paid-reference predicate caused a schema-read refusal and, when that read was temporarily admitted, invalid-data rejection before the update reached MySQL.
 
-**Blocker:** C commerce remained paying with no durable closed paid proof. Staff confirmation and browser persistence were NOT RUN. A bounded current-facts read found the completed handoff/identity and native PAID binding predicates passing, fee data readable and a current pending job, but this does not establish the historical first refusal. Missing private invocation diagnostic binding left that paid-reference refusal unretained. No cause is inferred from later state.
+**Minimum correction:** encode only the exact fee-name expected-old bytes as prepared hex, comparing `BINARY order_item_name=UNHEX(%s)`. Every original money/customer/payment/receipt/resource/job/session/lease/CAS predicate stays intact. Final payment/schema/ended guards are unchanged. No database isolation/schema change or callback suppression.
 
-Separate PHP-shutdown failures were retained: ended-reconciliation cleanup refusal/lost maintenance invocation, and protected-bookkeeping mutation refusal. Body progress is not whole-request PASS, and those failures are not established as the cause of the absent paid reference. No further worker or financial command ran after the blocker was identified.
+Actual wpdb/MySQL isolated schema proof: original Unicode query rejected, byte-equivalent ASCII-hex query updates one exact row, wrong preimage zero affected, original preimages preserved. Changed-scope WPCS0/0 and PluginCheck0 errors/2 inherited warnings on both sides,0 new. Earlier failed/nonrepresentative proof drafts retained; no full-plugin compliance claim.
 
-Containment restored: fresh grant permanently closed; original private config/MU/admission/policy hashes exact; provider wire disabled; temporary auth files removed; own disposable MySQL process stopped and socket absent. Failed clone/logs/SQL archive retained-review with removal after disposition. Exact candidate remains installed UNQUALIFIED with runtime stopped. Approved HTTPS/hosts/listeners were never reopened, so no Mac cleanup command is needed for this increment. Original database and historical133/A1/136/61/131/9715/B1 records were untouched. Self-service recovery OFF; Agreements.56/Core/PathC and hosted environments unchanged.
+Using retained synthetic PAID-state evidence without repeating payment/bookkeeping, the corrected native staff status path committed C `paid` and its closed paid proof. Normal capability/nonce-checked staff confirmation completed successfully. Separate fresh authenticated requests, including a new native Operator sign-in/session, verified `confirmed_paid`, valid durable paid evidence, no pending event, exclusive original booth and unchanged claim/generation/payment/deadline. This is NONPAYMENT server/session testing, not actual provider interoperability or browser persistence.
 
-## Shortest remaining path
+## Remaining blocker
 
-1. Establish the exact C paid-reference refusal and resolve it plus the observed cleanup failures without weakening payment/identity/reservation safeguards.
-2. One bounded critical same-operation continuation through staff booking confirmation and actual refresh/session persistence.
-3. Qualify actual accepted booth pricing and Production merchant configuration, then remaining candidate/infrastructure and separate Local→Staging→Production approval gates.
+The financial request body commits, but PHP shutdown still refuses the native resource-fingerprint diagnostic UPDATE. An isolated schema-read experiment exposed that later refusal; its failed source/process evidence is retained and the experiment is excluded from final source. No write permission was widened. The earlier recording failure is now fixed; the diagnostic failure remains separate. Whole-financial-request shutdown is NOT PASS.
 
-Paused for direction. No additional recovery, replay, provider request or payment is authorized by this checkpoint.
+Actual browser persistence was NOT RUN: separately required access approval remained pending; HTTPS/keychain trust/hosts/listeners were never opened. Server/session persistence does not substitute for browser qualification.
 
-## Preserved prior component milestone (historical; not installed PASS)
+## Remaining path
 
-Private source commit `4767f76a6e48b19dd388eed17e4e433bac91d9b0`, committed locally and NOT PUSHED. Market/Square split5 source remains uninstalled. Only sanitized documentation is published here.
+1. Resolve the exact native diagnostic UPDATE/shutdown boundary and verify a clean complete financial request without replaying payment.
+2. Complete actual browser refresh/session persistence.
+3. Qualify accepted booth prices and Production merchant configuration; dispose independent infrastructure/candidate acceptance and separate Local→Staging→Production approval gates.
 
-An exact completed **bookkept** handoff can now enter a separate financial request, reuse the original native financial mutex and fresh captured-funds validation, and commit the SAME ledger to PAID without Woo bookkeeping or another charge. The generic fresh-FINALIZING barrier remains. Only this explicit, current-authorized handoff entry admits the completed cohort; wrong/missing/unfinished evidence refuses. Original receipt/generation/customer/amount/merchant/capture instant and refunds remain protected. Native/C paid recording requires fresh capture timestamps to match the retained receipt.
+## Containment and retained evidence
 
-The existing automatic worker routes verified handoffs to ordinary bookkeeping and bookkept handoffs to financial completion; started/uncertain work is never replayed. The existing C outcome routine constructs its paid proof. Its paid-reference CAS now binds the complete handoff/job/native financial preimages, current native paid order/customer/amount/unique transaction bindings/provider-user association, original fee and bounded fee metadata, plus original operation/token/payload/session/lease checks. Exact proof/revision readback is mandatory. Lost acknowledgement preserves the committed state while reporting uncertainty. Booking confirmation remains a later separate request.
+Both disposable MySQL servers stopped and sockets absent; original private config/MU/policy hashes exact; provider wire disabled; all new grants permanently closed; temporary auth files removed. Confirmed and failed clones/logs/SQL archived privately with retain-review/removal disposition. Original runtime database never started. No new Square request, payment submission, original133 recovery, hosted change, delegation or cross-thread development. Protected historical native financial/order/meta/C records match retained preimages.133/A1/61/131/9715/B1 and old evidence remain protected; self-service recovery OFF; Agreements.56/Core/PathC untouched.
 
-Qualification:31 actual MySQL/C reference-CAS checks,64 composed native/C financial checks (including actual reconciliation routine reaching durable PAID plus C paid reference),14 actual worker dispatch checks and15 source-preservation/equivalence checks PASS. SDK models, wpdb/MySQL/native mutex, receipt eligibility/funds validator/native PAID CAS, C completion evidence/proof construction/reference CAS are actual. Principal/relationship/Core authorization, registry/cache/native environment/job/phase and HPOS order-reader interfaces remain explicitly synthetic. No installed WP/Woo full-callback, browser persistence, provider interoperability or full critical-journey PASS is claimed.
+Prior private source milestones and component evidence (handoff, normal bookkeeping, native binding/environment/HPOS and financial/C CAS qualification) remain preserved at their declared scopes. Superseded artificial-composition proof stays superseded. Previous installed FAIL and failed shutdown chronology are not relabeled successful by this milestone.
 
-Changed-file WPCS623errors/92warnings→622/92, no new findings. PluginCheck1error/5warnings→1/6: one new closed prepared-predicate false positive explicitly disposed; existing expanded prepared sink reviewed; two shifted source-message references mapped;0unmapped. Native/full-plugin debt remains, with no submission-clean claim.
-
-## Retained completed components
-
-- Durable one-use handoff, immutable payment/reservation identity and guarded persistence.
-- Initial authenticated payment response→receipt/capture/handoff→FINALIZING path; return to existing protected booking status.
-- Guarded ordinary Woo bookkeeping using normal native helpers/callbacks in its separate request.
-- Native PAID and durable C paid-reference completion described above.
-- Earlier diagnostics/native binding/environment/HPOS source corrections remain qualified only at their recorded scopes. Superseded artificial native-helper composition evidence stays superseded.
-
-Private source milestones `dd8ae013`, `e8a951d2`, `756e744b`, `d9d84f67`, `28324843`, `1b9a1852` and `4767f76a` are preserved locally. The earlier installed failure (Woo completed while ledger FINALIZING/booking unconfirmed) remains historical FAIL; these new component results do not relabel it successful.
-
+Paused for direction. Production and independent infrastructure HOLD remain.
