@@ -2,7 +2,17 @@
 
 **Local order139 continuation CONDITIONAL PASS: paid, staff-confirmed and session-persistent. Production/infrastructure HOLD unchanged.**
 
-## Latest actual Sandbox attempt — BLOCKING FAIL before provider payment
+## Private adapter and order140 disposition — PASS
+
+Corrected private arming provenance to the actual installed source; all original frame/nonce/tuple/current-user/session/lease guards preserved. Focused actual PHP declaration/reflection/source-equivalence checks pass. One consolidated dependency audit found no unexpected drift;2712 original installed files matched before the approved closure-only successor. Worker/root/native bookkeeping/notice hashes, case/router/amount/snapshot, closed grants, route limits and private storage checked together. Diagnostic readiness now blocks admission when required sinks are absent/unsafe; first-source refusal mapping, first-entry preservation, bounded storage, missing-file/wrong-mode negatives and secret exclusion pass. This is focused nonpayment preparation, not a new checkout/capture qualification.
+
+Owner separately approved$30 support in the existing typed no-dispatch closure: retain$15/$30 scope, require native decimal amount exactly equals immutable accepted cents using the existing money helper. Unique Market0.16.63-local.20261225.210close140 installed from exact121-file artifact; paired Square/Reportingprod2 unchanged.11 focused financial checks pass; WPCS0/0; PluginCheck0errors/2retained warnings,0new findings. Original accepted packages and prior reviews retained.
+
+AFTER original140 deadline04:32:53UTC, fresh native facts proved no dispatch/no ledger/no basis/no capture/no child money and the original unattempted waiting job. Normal authenticated administrator/nonce/exclusions/guarded CAS permanently closed140. A NEW completed request verified closure, followed by a separately verified canonical release of only its originalA1 claim generation. Order140/amount/customer/fee/consent/reservation/deadline/history retained; other rows and historical financial protections exact. No provider/payment/retry/financial settlement/repricing/new fixture, browser restoration or hosted change. All old grants stayed closed/consumed; prospective self-service remainsOFF. Temporary DB access removed, original config restored, database/socket stopped; HTTPS/hosts/listeners remain absent.
+
+Private source commit13671fe local, not pushed. Actual Sandbox capture→recording→bookkeeping→staff confirmation→persistence remains unfinished; order139 simulation remains accepted and was not repeated. Next is one separately authorized actual Sandbox checkout using existing prepared resources and valid merchant proof, with fresh one-use execution binding. No new fixture/framework/redundant simulation proposed. Production merchant configuration/verification and separate infrastructure/Staging/Production approvals remain. Production/infrastructure HOLD unchanged.
+
+## Previous actual Sandbox attempt — BLOCKING FAIL before provider payment
 
 Fresh native Sandbox merchant verification PASSED: one OAuth-status POST and one GET of ONLY the configured location, both200; no location enumeration/retry. Normal nonce-controller REQUEST correction enabled the existing January16 map. Safari trusted sign-in and selection/Review both showed A1/$30. No new fixture/date, public candidate change or repeated simulation.
 
