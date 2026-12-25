@@ -2,7 +2,19 @@
 
 **Local order139 continuation CONDITIONAL PASS: paid, staff-confirmed and session-persistent. Production/infrastructure HOLD unchanged.**
 
-## Current risk-based milestone:139 PAID, staff-confirmed and persistent
+## Latest source milestone: authenticated Production verification implemented
+
+Source/component PASS, actual Production seller NOT yet verified. Candidate0.16.63-local.20261225.210prod1; private commit `71548578d5d04bccc808e06fb16cf58c4d39d900` local, **not pushed**. Accepted139/30USD confirmed/persistent simulation remains COMPLETE and was not repeated; housekeeping warnings deferred.
+
+Added ordinary administrator verification form/action with existing role/nonce routing, separate nonfinancial request/original mysqli/no owned applications lock checks. Exactly one authenticated TLS OAuth-statusPOST, then only if valid oneGET of the configured location. No enumeration/redirect/retry/automatic payment enable. Bounded15second/64KiB requests; no credential/header/body logging. Match current app/seller/configured activeUS/USD/card capability, required existing scopes and actual credential expiry. Recheck authority/connection/config/token before native proof write and exact readback; interrupted/false save explicit. Proof follows native credential expiry (no hourly operator task); native location cache untouched.
+
+Merchant/proof routing and immutable-scope/current-environment isolation implemented. Existing Sandbox proof format preserved; Production credentials cannot authorize old Sandbox operations. Preflight remains Sandbox by default; native Framework's descriptive production label is not API-environment authority.65 final combined nonpayment checks cover actual verifier/phase SQL/native getter/model/setup-command/admin-post/nonce-action bodies using real mysqli ownership and declared synthetic WP/credential/HTTP/native transaction interfaces. Not live TLS/provider interoperability or installed Production financial qualification. No new application fixture/payment/provider request, hosted action, browser/Mac access, delegation or review cycle.
+
+Remaining essential code: distinct Production claim/operation/paid evidence, native receipt and customer namespace admission, and scoped Production host/ordinary-bookkeeping preflight. Current financial publisher/native PSP still refuse unsupported Production cohorts; no live activation. Next qualification should consolidate those new bindings in one contained run, reusing139 and prior safeguards rather than repeating checkout. Actual merchant verification authorization deferred until independent wiring is ready so freshness is not consumed prematurely. Infrastructure/security/cumulative/hosted HOLDs unchanged.
+
+Changed PHP syntax PASS; final new merchant/environment code WPCS0/0, inherited untouched UI alignment/3 prepared-predicate warnings retained/disposed, no new actionable finding/full-plugin-clean claim. Source-only candidate not installed/packaged. Isolated component server stopped; accepted139/runtime risk1/nativeSquare/Core/Agreements/PathC and old grants untouched. No Mac cleanup.
+
+## Completed simulated milestone:139 PAID, staff-confirmed and persistent
 
 Owner replaced stop-at-first-noncritical-failure with risk-based qualification. **CONDITIONAL PASS** for the isolated Local continuation; not real Square/Production acceptance. Market0.16.63-local.20261224.210risk1; native Squareprice1 unchanged. Private source/evidence commit `0c876691a429682e82e04f717f8d928a71a6424e`, local **not pushed**.
 
