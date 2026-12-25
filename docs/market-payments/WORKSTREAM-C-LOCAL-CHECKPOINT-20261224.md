@@ -1,8 +1,22 @@
 # #210 / #211 — consolidated Local checkout checkpoint, December24,2026
 
-**Local order139 continuation CONDITIONAL PASS: paid, staff-confirmed and session-persistent. Production/infrastructure HOLD unchanged.**
+**Actual Sandbox141 capture PASS; bookkeeping completion BLOCKING FAIL. Production/infrastructure HOLD unchanged.**
 
-## Private adapter and order140 disposition — PASS
+## Actual Square Sandbox141 — capture PASS, bookkeeping BLOCKING FAIL
+
+**Actual$30USD captured EXACTLY ONCE and durably retained.** Same existing Market46/January16/vendor126 row/setup and installed close140/pairedprod2 reused; native fresh offer/consent created original141/30-minute exclusiveA1 hold. No new fixture, simulation, review campaign, public source/package change, live charge, hosted work or hosting investigation. Current native merchant proof/cache reused; zero setup requests repeated.
+
+Actual strict-TLS native Square requests: customerGET1, orderPOST1, same-orderGET2, CreatePaymentPOST1; allHTTP200. No customer creation, paymentGET, retry/replacement or other provider request. Native capture response04:46:29UTC:3000USD/COMPLETED/CAPTURED.12 fresh native readback checks pass: matched payment ID/generation, typed captured-response receipt, capture/basis proof, customer, amount, original claim/deadline and capture before expiry. Receipt hash6a77a7e653c9cf2e42e1a9e508c35625955b610c9e1c1e999ed4f2bf15913aac. No later freshness/refund observation implied.
+
+**Genuine blocker:** one existing worker started ordinary Woo bookkeeping, then bvmme_bk_deny threw at booking-bookkeeping-guard.php58. The runner omitted its fixed first_refusal from diagnostic context; the private sink omitted the sanitized caller trace. Exact rejected SQL/caller/reason remains UNRETAINED—no invented plugin/key cause. Current141: Cpaying, ledgerFINALIZING/oneCAPTUREDleg/receipt, handoffstarted, Woopending with matching transactionID, jobpending/attempt1; protectedA1/original05:15:07UTCdeadline. No started-handoff reset, native callback-chain replay, forcedPAID/confirmation/release/refund/void. Staff confirmation/persistent confirmed booking NOT qualified. Do not charge again.
+
+WARNING, safely handled: restored only140's immutable CLOSED-record certificate for native rebooking verification; all native current no-money/preimage checks remained. Initial refused reservation command had no intent/acceptance/hold/order; only its exact stale client sessionStorage UUID was cleared after authoritative negatives, then normal map/Review/fresh consent succeeded. No financial/server-state reset. Processing copy briefly said$15 while order/button/provider used$30; no incorrect charge. Paid-but-booking-pending guidance remains an identified refinement.
+
+1,141 preexisting financial/operational rows exact.141's capture/receipt/partial-bookkeeping/customer/price/consent/reservation/deadline/history preserved; old140/133/61/131/136/139/9715 protected. DispatchOFF; payment journal permanentlyCONSUMED; no replay. Own sessions signed out, exact hosts/HTTPSleaf/trust removed, originalconfig/MUs restored, temporaryDBaccount removed, database/socket/listeners stopped. Existing pending durable job preserved; no background executor remains. No Mac cleanup.
+
+**Shortest next step needs NO new charge/fixture:** diagnose and correct bookkeeping refusal with existing141 facts/isolated NONPAYMENT evidence; establish safe completion-only disposition for its started handoff, then finalize SAME141PAID/staff confirmation/persistence. Preserve financial/exclusive/duplicate guards.139 evidence remains reusable. Private checkpoint cfdbf60 committed locally, not pushed. Production/infrastructure HOLD and separate merchant/hosted approvals unchanged.
+
+## Previous private adapter and order140 disposition — PASS
 
 Corrected private arming provenance to the actual installed source; all original frame/nonce/tuple/current-user/session/lease guards preserved. Focused actual PHP declaration/reflection/source-equivalence checks pass. One consolidated dependency audit found no unexpected drift;2712 original installed files matched before the approved closure-only successor. Worker/root/native bookkeeping/notice hashes, case/router/amount/snapshot, closed grants, route limits and private storage checked together. Diagnostic readiness now blocks admission when required sinks are absent/unsafe; first-source refusal mapping, first-entry preservation, bounded storage, missing-file/wrong-mode negatives and secret exclusion pass. This is focused nonpayment preparation, not a new checkout/capture qualification.
 
