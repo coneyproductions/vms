@@ -2,7 +2,21 @@
 
 **Local order139 continuation CONDITIONAL PASS: paid, staff-confirmed and session-persistent. Production/infrastructure HOLD unchanged.**
 
-## Latest source milestone: Production operation/customer/merchant/receipt wiring
+## Latest installed milestone: exact paired candidate PASS
+
+Market0.16.63-local.20261225.210prod2 / Square5.5.5-sr.20261225.210prod2 / Reporting0.1.6-local.20261225.210prod2 are installed from exact retained packages:121/2577/14 files, all2712 manifest matches. Functional source `79eff805c07a78865f97d34934d3e61ba9c66b26`; installation/evidence commit `e6de19f1117929174b7c268935e25cf89820a9a3` local, **not pushed**. No correction or new feature was needed. Previous61 component/scanner checks and accepted order139/$30 checkout/confirmation/browser persistence are reused;139 was NOT replayed.
+
+25 actual installed checks PASS in normal WordPress/native requests: paired registration/source, default-OFF Production, operation/customer bindings, native transaction preflight, relationship readiness and retained139 paid/confirmed/deadline evidence. Full PHP processes exit0. Initial test-account visibility lacked SELECT on four MySQL observation tables; read-only visibility corrected the test restriction, then native preflight passed. No financial bypass/source change or Production database permission change.
+
+The entire application logical database dump is byte-identical before/after. Original133/A1/136/61/131/9715/B1/139, closed grants and protected source remain unchanged. Original config/MUs restored; temporary read-only account removed/server stopped. Candidate installation retained. No provider/payment/hosted/browser/Mac action, new fixture, checkout replay, delegation or review cycle. No Mac cleanup remains. Merchant readiness remains closed/expired, honestly NOT verified.
+
+Exact package SHA256: Market `f3b7bbff8a5929702eafeab4451040e3865cf59a7ab52edc2b4c421c45c1e5a2`; Square `18fa8ec0d0fd482e1b62fa7e7d5d3b206fef68c0fb38aac7732031316b628250`; Reporting `0fb739124ce0ab66cc4f193517d9a324f93490c40c2403cfd5384386c0dd8c88`. Packages/private rollback evidence retained, not published.
+
+**Owner authorization now required:** one fresh actual Square Sandbox website checkout (accepted normal rate, at most$30, no live funds), necessary bounded same-operation native setup/status requests, and same bounded Local HTTPS/browser access. No replay/reuse of139, historical recovery, additional simulation/test date, retry or live activation. Prerequisites completed before explicit acceptance starts30-minute hold; any insufficient existing fixture eligibility is reported before expanding scope. Detailed bounded request/owner configuration steps retained in the worktree.
+
+After that succeeds: owner confirms intended launch rates/seller/location; native WooCommerce Square Production connection/configuration and authenticated seller verification under separately authorized access; independent infrastructure HOLD release and separate Staging→Production approvals. No extra simulation or optional-feature campaign proposed. Revenue readiness remains CONDITIONAL; Production/infrastructure HOLD unchanged.
+
+## Previous source milestone: Production operation/customer/merchant/receipt wiring
 
 **CONDITIONAL PASS — source and focused NONPAYMENT bindings; not installed or release-approved.** Market0.16.63-local.20261225.210prod2 / Square5.5.5-sr.20261225.210prod2 / Reporting0.1.6-local.20261225.210prod2. Private source commit `79eff805c07a78865f97d34934d3e61ba9c66b26`, local **not pushed**. Accepted order139/$30 confirmed/persistent simulation remains COMPLETE and was not repeated.
 
@@ -114,9 +128,9 @@ Only a freshly initialized disposable component database was used; database drop
 
 ## Shortest remaining revenue path
 
-1. Assemble/install the exact paired source candidate in isolated Local and check new admission wiring against actual native registration/storage. Reuse the accepted $30 checkout and its confirmation/persistence evidence; do not replay it or create another fixture.
-2. Owner confirms the intended Production Square seller and active US/USD card location. After environment/HOLD authorization, use existing WooCommerce Square settings for card charges, with saved-card/wallet/gift routes disabled for this minimum scope, and review actual accepted rates/paid terms. Credentials stay private. Separately authorize one OAuth-status POST and one conditional GET of only the configured location; no payment/enumeration implied.
-3. Resolve the independent infrastructure HOLD, obtain separate Staging installation/acceptance and Production promotion/activation approval, preserving the identical accepted artifact/rollback. Production remains HOLD; this checkpoint is not live/provider/installed qualification or release approval.
+1. Approve and execute ONE fresh actual Square Sandbox checkout on an eligible existing test occurrence/resource, with bounded native customer/order/merchant/status requests and temporary Local browser access. Reuse installed/component/order139 evidence; no new simulation, test date, retry or historical recovery.
+2. Owner confirms intended normal launch prices, Production seller and active US/USD location. After authorized hosted configuration/HOLD disposition, use existing WooCommerce Square settings for card charges without saved-card/wallet/gift routes; separately verify that seller using one OAuth-status POST and one conditional configured-location GET. Do not share tokens/passwords.
+3. Resolve infrastructure HOLD and separately authorize Staging installation/acceptance, then identical-artifact Production promotion/activation. No live payment or deployment is authorized now.
 
 ## Preserved successful baseline
 
