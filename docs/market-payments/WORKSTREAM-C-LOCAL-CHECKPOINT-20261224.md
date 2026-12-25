@@ -2,6 +2,16 @@
 
 **Local order139 continuation CONDITIONAL PASS: paid, staff-confirmed and session-persistent. Production/infrastructure HOLD unchanged.**
 
+## Latest actual Sandbox preparation — approved, unconsumed
+
+Actual payment qualification **NOT RUN** at the30-minute checkpoint:0 Square requests/submissions, no accepted hold/order/timer. The prior owner approval remains unused; no renewed payment authorization requested. Exact installed prod2 source/packages and accepted139 simulation are unchanged.
+
+Prepared one prospective participation on existing January16/Market46, using existing technical business/customer, ordinary10x10/no-power setup, normal-rate eligibility, existing terms and immutable$30/zero-tax offer forA1. No new date, custom-price override, old commitment/rate/geometry/capacity change or identity creation.1063 original financial/operational rows and all original46rows/date/geometry remain exact.
+
+Remaining private preparation: native map controller draft must populate REQUEST as well as POST for normal nonce validation; no publication was confirmed. Fresh one-use actual adapter is an INACTIVE draft, with no old grants/counters copied or armed. Constrain the old Sandbox merchant verifier's location-list call to the configured-location-only request authorized by the owner, then seal the current manifest/worker and complete readiness BEFORE accepting once. No checkout-source correction, extra simulation, broader framework or new review cycle is proposed.
+
+Temporary access cleaned: exact hosts/leaf removed, own CLI sessions signed out, original config/MUs restored, temporary DB account removed/server stopped. No provider allowance consumed or expired grant reopened. Source/evidence checkpoint `daa2776dfa6d6dc5b357ccc4b6790f867d3336a3` local, **not pushed**. Production/infrastructure HOLD unchanged; owner handles GoDaddy and malware work remains deferred, with no hosting investigation by C.
+
 ## Latest installed milestone: exact paired candidate PASS
 
 Market0.16.63-local.20261225.210prod2 / Square5.5.5-sr.20261225.210prod2 / Reporting0.1.6-local.20261225.210prod2 are installed from exact retained packages:121/2577/14 files, all2712 manifest matches. Functional source `79eff805c07a78865f97d34934d3e61ba9c66b26`; installation/evidence commit `e6de19f1117929174b7c268935e25cf89820a9a3` local, **not pushed**. No correction or new feature was needed. Previous61 component/scanner checks and accepted order139/$30 checkout/confirmation/browser persistence are reused;139 was NOT replayed.
@@ -12,7 +22,7 @@ The entire application logical database dump is byte-identical before/after. Ori
 
 Exact package SHA256: Market `f3b7bbff8a5929702eafeab4451040e3865cf59a7ab52edc2b4c421c45c1e5a2`; Square `18fa8ec0d0fd482e1b62fa7e7d5d3b206fef68c0fb38aac7732031316b628250`; Reporting `0fb739124ce0ab66cc4f193517d9a324f93490c40c2403cfd5384386c0dd8c88`. Packages/private rollback evidence retained, not published.
 
-**Owner authorization now required:** one fresh actual Square Sandbox website checkout (accepted normal rate, at most$30, no live funds), necessary bounded same-operation native setup/status requests, and same bounded Local HTTPS/browser access. No replay/reuse of139, historical recovery, additional simulation/test date, retry or live activation. Prerequisites completed before explicit acceptance starts30-minute hold; any insufficient existing fixture eligibility is reported before expanding scope. Detailed bounded request/owner configuration steps retained in the worktree.
+**Owner authorization subsequently APPROVED, still unconsumed:** one fresh actual Square Sandbox website checkout (accepted normal rate, at most$30, no live funds), necessary bounded same-operation native setup/status requests, and same bounded Local HTTPS/browser access. No replay/reuse of139, historical recovery, additional simulation/test date, retry or live activation. Prerequisites completed before explicit acceptance starts30-minute hold; any insufficient existing fixture eligibility is reported before expanding scope. Detailed bounded request/owner configuration steps retained in the worktree.
 
 After that succeeds: owner confirms intended launch rates/seller/location; native WooCommerce Square Production connection/configuration and authenticated seller verification under separately authorized access; independent infrastructure HOLD release and separate Staging→Production approvals. No extra simulation or optional-feature campaign proposed. Revenue readiness remains CONDITIONAL; Production/infrastructure HOLD unchanged.
 
@@ -128,7 +138,7 @@ Only a freshly initialized disposable component database was used; database drop
 
 ## Shortest remaining revenue path
 
-1. Approve and execute ONE fresh actual Square Sandbox checkout on an eligible existing test occurrence/resource, with bounded native customer/order/merchant/status requests and temporary Local browser access. Reuse installed/component/order139 evidence; no new simulation, test date, retry or historical recovery.
+1. Finish the preserved private setup and execute the ALREADY APPROVED ONE fresh actual Square Sandbox checkout on an eligible existing test occurrence/resource, with bounded native customer/order/merchant/status requests and temporary Local browser access. Reuse installed/component/order139 evidence; no new simulation, test date, retry or historical recovery.
 2. Owner confirms intended normal launch prices, Production seller and active US/USD location. After authorized hosted configuration/HOLD disposition, use existing WooCommerce Square settings for card charges without saved-card/wallet/gift routes; separately verify that seller using one OAuth-status POST and one conditional configured-location GET. Do not share tokens/passwords.
 3. Resolve infrastructure HOLD and separately authorize Staging installation/acceptance, then identical-artifact Production promotion/activation. No live payment or deployment is authorized now.
 
