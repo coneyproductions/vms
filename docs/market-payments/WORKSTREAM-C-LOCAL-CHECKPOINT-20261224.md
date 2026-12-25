@@ -1,8 +1,24 @@
 # #210 / #211 — consolidated Local checkout checkpoint, December24,2026
 
-**Accepted-price source/component PASS; installed variable-price integration and Production payments remain HOLD. Infrastructure HOLD unchanged.**
+**Local order139 continuation CONDITIONAL PASS: paid, staff-confirmed and session-persistent. Production/infrastructure HOLD unchanged.**
 
-## Current result: one normal-$30 installed checkout FAIL / protected stop
+## Current risk-based milestone:139 PAID, staff-confirmed and persistent
+
+Owner replaced stop-at-first-noncritical-failure with risk-based qualification. **CONDITIONAL PASS** for the isolated Local continuation; not real Square/Production acceptance. Market0.16.63-local.20261224.210risk1; native Squareprice1 unchanged. Private source/evidence commit `0c876691a429682e82e04f717f8d928a71a6424e`, local **not pushed**.
+
+SAME139/3000USD/customer/receipt/reservation reused, no new fixture/payment replay. The handoff was alreadybookkept; no Woo bookkeeping repeated. Restricted normal worker continuation committed Cpaid/nativePAID/Woo completed. Normal authenticated staff confirm_paid exited0. Fresh authoritative proof confirms exclusiveA1/confirmed_paid/valid paid evidence/no pending event/same order and original deadline/nativeReady. Safari fresh native login and refresh both show A1 confirmed,$30paid,139. Zero new submissions this increment; emulator total remains1. No actual provider request, real payment, hosted action, delegation or duplicate review.
+
+**WARNING, corrected:** the12 recognized-cache-statement budget is diagnostic rather than a financial veto. Exact native SQL shapes, row/preimage bounds, source/profile/current original session/actor/token/lease predicates and every financial/failed/ended negative fence remain. No unknown SQL/auth/payment permission. Warning/excess fields added to existing redacted diagnostics.9 focused classifier checks pass; actual continuation cache count was not retained, so no fabricated measured excess or claim that this change alone caused completion.
+
+**WARNING, retained:** worker process255 occurred afterPAID. Existing sanitized trace identifies cron-lock cleanup and ClearLogs shutdown observation refusal; fresh staff request/browser/core/financial proofs pass. Background job remains pending(attempt2). No unsafe cleanup/task permission or failed-latch reset; full shutdown/job retirement not claimed PASS. Optional private JSONL sink had lacked its pre-created file; original first-refusal artifact remains immutable, native log supplies current sanitized housekeeping cause. These limitations no longer stop unrelated successful qualification, but remain explicit operational follow-up.
+
+**Production admission implementation advanced:** native Production configuration gate and matching of already-observed OAuth status/actual native SDK Location now validate environment-specific credentials/location,USD/card-charge settings, same app/seller/configured activeUS/USD/card-processing location, required native scopes and expiry. Existing legitimate scope supersets observed, not newly requested or rejected.33 native-getter/model component checks pass. Helpers perform no request/decryption/write/enable; all results still say provider_verified=false/payment_execution_enabled=false until authenticated provenance/verification and execution integration exist. No actual Production connection or fully wired admission claimed.
+
+**BLOCKING FAIL for live release:** current payment execution still Sandbox-only. Minimum remaining code is authenticated Production seller verification and explicit Production operation/customer/merchant/receipt admission using the existing financial safeguards; owner-authorized external verification and infrastructure/cumulative/hosted approvals remain separate. Custom overrides/recovery/nonessential automation deferred. Owner can confirm intended US/USD Square seller/location and ordinary booth rates without sending tokens, and resolve the existing hosting security/cron/email HOLD; no hosted setting changes requested now.
+
+Final changed-scope WPCS0/0; PC3 inherited prepared-predicate warnings disposed, merchant module0/0both; no new actionable finding/full-plugin compliance claim. Source/installed120-file manifest exact. All original rows across20 protected tables and60 financial records exact.139 retained-active confirmed with original audit/deadline/pending-job evidence;133/A1/136/A2/61/131/9715/B1 preserved. Cleanup complete: logout, own services/MySQL/socket stopped, exact cert/trust removed/SSL refuses, hosts/config/MU/router restored, temporary auth removed, continuation grant permanentlyCLOSED. No Mac cleanup remains.
+
+## Prior result: one normal-$30 installed checkout FAIL / protected stop one normal-$30 installed checkout FAIL / protected stop
 
 Private evidence checkpoint `6e83b04829cbf79e2166a97c5fd68d0ac3758b2e` committed locally, **not pushed**. No public functional-source change or new package. Production/infrastructure HOLD unchanged.
 
