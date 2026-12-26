@@ -1,20 +1,43 @@
-# Backstage Venue Manager source reconciliation
+# Backstage Venue Manager
 
-The Production-verified cumulative BVM source is proposed at
-[`backstage-venue-manager/`](backstage-venue-manager/) for
-`1.3.21-cumulative.20261117.61021431`.
+Backstage Venue Manager is a WordPress project for venue operations and related
+workflows. This repository contains development history and documentation; its
+contents do not by themselves establish a current supported release, production
+installation or WordPress.org submission readiness.
 
-[Source scope and authority](docs/BVM-SOURCE-BASELINE.md) ·
-[Release identity and acceptance limits](docs/audits/issue-6/releases/1.3.21-cumulative.20261117.61021431/RELEASE.md)
+## Source lineage and packaging boundary
 
-This source-only integration is pending owner review. Publication alone does not
-merge it or designate a canonical branch. Future BVM work should use the cumulative
-baseline only after explicit owner-approved integration and source designation.
-The legacy repository-root plugin files remain preserved; do not combine them with
-the cumulative plugin when packaging.
+The previously accepted cumulative source baseline is
+[`backstage-venue-manager/`](backstage-venue-manager/), version
+`1.3.21-cumulative.20261117.61021431`. Its owner-approved source-path integration
+is recorded in [merge commit 7627b6e](https://github.com/coneyproductions/vms/commit/7627b6e70362a32d282784f70c9bb3834959e8a0).
+See the existing [source containment and packaging record](docs/BVM-SOURCE-BASELINE.md);
+its proposal-era authority wording predates that accepted integration.
 
-The public export contains 430 files. The complete approved release contains 432;
-two private release assets are deliberately excluded from Git. Keep the frozen
-complete package and verify its full manifest for installation or promotion.
-The existing manual Local → Staging → Production protocol and separate environment
-approvals remain required. No website changes are made by this source integration.
+Repository-root plugin files are historical and distinct from that cumulative tree.
+**Do not combine these trees for packaging.** The public cumulative export also
+excludes two privately retained release assets and is not the complete accepted
+distributable; follow the containment record's complete-package boundaries.
+Historical source acceptance establishes neither current deployment nor current
+qualification or release authority. Later changes and releases require applicable
+source reconciliation, qualification and separate environment authorization.
+
+## Development and release approach
+
+Development uses scoped tasks, risk-based qualification and reuse of applicable
+accepted evidence. Changes preserve accepted functionality, security, financial
+integrity and recovery. Compatible plugins can be released independently when
+actual dependencies permit. Hosted releases require separate Staging and Production
+authorization for the identical accepted artifact.
+
+See [Development approach](docs/DEVELOPMENT.md). Historical handoffs and dated
+readiness checklists describe their original checkpoints and are not current
+release approval or the sole authority for future priorities.
+
+## Architectural direction
+
+Retain useful WooCommerce functionality, reduce unnecessary paid plugin dependencies,
+reuse existing workflows and avoid competing checkout implementations. Future vendor
+invoicing and verified payment recording should support modular payment/bookkeeping
+integrations. These are planning priorities, not claims that features are complete
+or authorization to change existing financial contracts.

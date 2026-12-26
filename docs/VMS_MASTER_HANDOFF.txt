@@ -1,3 +1,5 @@
+> **Historical handoff notice — December 26, 2026:** This document records an earlier VMS checkpoint and its original handoff conventions. Its format locks, universal handoff/checklist requirements, priorities and blanket approval rules are not current development governance. Preserve the historical content and evidence; use the current approved development scope and release instructions. Nothing here establishes current installation, qualification or deployment authority.
+
 THIS THREAD TASK TITLE - [FILL] - [FILL: YYYY-MM-DD HH:MM] (America/Chicago)
 
 ================================================================================
